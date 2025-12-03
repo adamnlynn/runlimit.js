@@ -1,0 +1,41 @@
+# Dependencies
+node_modules/
+
+# Build output (included via files in package.json)
+# dist/
+
+# Source files (not needed in package)
+src/
+test/
+examples/
+
+# Config files
+tsconfig.json
+.eslintrc.js
+.eslintrc.json
+vitest.config.ts
+.editorconfig
+
+# IDE
+.vscode/
+.idea/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+npm-debug.log*
+
+# Test coverage
+coverage/
+
+# Git
+.git/
+.gitignore
+
+# Development files
+*.tsbuildinfo
+.env
+.env.*
